@@ -1,0 +1,302 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:is(.dark *));
+
+/* ═══════════════════════════════════════════════
+   DAWRA'Z COLLECTION — UPDATED COLOR GUIDE
+   
+   #002440  Deep Navy        — Primary / CTA Buttons
+   #FFFFFF  White            — Text / Accents
+   #FFFDF0  Cream White      — Alternate Background
+   #003a6b  Navy Mid         — Hover / Secondary
+   #001828  Navy Dark        — Depth
+   #333333  Deep Charcoal    — Main Text
+═══════════════════════════════════════════════ */
+
+:root {
+  --dawraz-black:       #002440;
+  --dawraz-gold:        #002440;
+  --dawraz-gold-pale:   #e8f0f7;
+  --dawraz-gold-bronze: #001828;
+  --dawraz-charcoal:    #333333;
+  --dawraz-cream:       #FFFFFF;
+  --dawraz-navy:        #002440;
+  --dawraz-navy-mid:    #003a6b;
+  --dawraz-navy-dark:   #001828;
+
+  --background:                  0 0% 100%;
+  --foreground:                  0 0% 20%;
+  --card:                        0 0% 100%;
+  --card-foreground:             0 0% 20%;
+  --popover:                     0 0% 100%;
+  --popover-foreground:          0 0% 20%;
+  --primary:                     210 100% 14%;
+  --primary-foreground:          0 0% 100%;
+  --secondary:                   210 60% 90%;
+  --secondary-foreground:        210 100% 14%;
+  --muted:                       60 30% 94%;
+  --muted-foreground:            0 0% 45%;
+  --accent:                      210 60% 90%;
+  --accent-foreground:           210 100% 14%;
+  --destructive:                 0 84% 60%;
+  --destructive-foreground:      0 0% 100%;
+  --border:                      210 40% 82%;
+  --input:                       210 40% 88%;
+  --ring:                        210 100% 14%;
+  --chart-1:                     210 100% 14%;
+  --chart-2:                     210 70% 30%;
+  --chart-3:                     0 0% 20%;
+  --chart-4:                     210 60% 70%;
+  --chart-5:                     210 100% 10%;
+  --radius:                      0.625rem;
+  --sidebar:                     210 100% 14%;
+  --sidebar-foreground:          0 0% 100%;
+  --sidebar-primary:             0 0% 100%;
+  --sidebar-primary-foreground:  210 100% 14%;
+  --sidebar-accent:              210 80% 20%;
+  --sidebar-accent-foreground:   0 0% 100%;
+  --sidebar-border:              210 80% 22%;
+  --sidebar-ring:                0 0% 100%;
+}
+
+.dark {
+  --background:           0 0% 0%;
+  --foreground:           0 0% 100%;
+  --card:                 0 0% 8%;
+  --card-foreground:      0 0% 92%;
+  --popover:              0 0% 6%;
+  --popover-foreground:   0 0% 92%;
+  --primary:              210 100% 14%;
+  --primary-foreground:   0 0% 100%;
+  --secondary:            0 0% 15%;
+  --secondary-foreground: 0 0% 100%;
+  --muted:                0 0% 15%;
+  --muted-foreground:     0 0% 60%;
+  --accent:               210 80% 25%;
+  --accent-foreground:    0 0% 100%;
+  --destructive:          0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border:               0 0% 20%;
+  --input:                0 0% 20%;
+  --ring:                 210 100% 14%;
+  --sidebar:              210 100% 14%;
+  --sidebar-foreground:   0 0% 100%;
+  --sidebar-primary:      0 0% 100%;
+  --sidebar-primary-foreground: 210 100% 14%;
+  --sidebar-accent:       210 80% 20%;
+  --sidebar-accent-foreground: 0 0% 100%;
+  --sidebar-border:       210 80% 18%;
+  --sidebar-ring:         0 0% 100%;
+}
+
+@theme inline {
+  --font-sans:                         'Geist', 'Geist Fallback';
+  --font-mono:                         'Geist Mono', 'Geist Mono Fallback';
+  --color-background:                  var(--background);
+  --color-foreground:                  var(--foreground);
+  --color-card:                        var(--card);
+  --color-card-foreground:             var(--card-foreground);
+  --color-popover:                     var(--popover);
+  --color-popover-foreground:          var(--popover-foreground);
+  --color-primary:                     var(--primary);
+  --color-primary-foreground:          var(--primary-foreground);
+  --color-secondary:                   var(--secondary);
+  --color-secondary-foreground:        var(--secondary-foreground);
+  --color-muted:                       var(--muted);
+  --color-muted-foreground:            var(--muted-foreground);
+  --color-accent:                      var(--accent);
+  --color-accent-foreground:           var(--accent-foreground);
+  --color-destructive:                 var(--destructive);
+  --color-destructive-foreground:      var(--destructive-foreground);
+  --color-border:                      var(--border);
+  --color-input:                       var(--input);
+  --color-ring:                        var(--ring);
+  --color-chart-1:                     var(--chart-1);
+  --color-chart-2:                     var(--chart-2);
+  --color-chart-3:                     var(--chart-3);
+  --color-chart-4:                     var(--chart-4);
+  --color-chart-5:                     var(--chart-5);
+  --radius-sm:                         calc(var(--radius) - 4px);
+  --radius-md:                         calc(var(--radius) - 2px);
+  --radius-lg:                         var(--radius);
+  --radius-xl:                         calc(var(--radius) + 4px);
+  --color-sidebar:                     var(--sidebar);
+  --color-sidebar-foreground:          var(--sidebar-foreground);
+  --color-sidebar-primary:             var(--sidebar-primary);
+  --color-sidebar-primary-foreground:  var(--sidebar-primary-foreground);
+  --color-sidebar-accent:              var(--sidebar-accent);
+  --color-sidebar-accent-foreground:   var(--sidebar-accent-foreground);
+  --color-sidebar-border:              var(--sidebar-border);
+  --color-sidebar-ring:                var(--sidebar-ring);
+
+  /* ── Dawra'z direct utility tokens ────────── */
+  --color-dawraz-black:        #002440;
+  --color-dawraz-gold:         #002440;
+  --color-dawraz-gold-pale:    #e8f0f7;
+  --color-dawraz-gold-bronze:  #001828;
+  --color-dawraz-charcoal:     #333333;
+  --color-dawraz-cream:        #FFFFFF;
+  --color-dawraz-navy:         #002440;
+  --color-dawraz-navy-mid:     #003a6b;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    box-sizing: border-box;
+  }
+
+  html {
+    overflow-x: clip;
+    max-width: 100%;
+    width: 100%;
+  }
+
+body {
+  background-image: url('/background.png');
+  background-repeat: repeat;
+  background-size: 320px;
+  background-attachment: local;
+}
+.products-glass-bg {
+  background: linear-gradient(135deg, #dde8f4 0%, #c8daea 40%, #d4e4f0 100%);
+   background-blend-mode: multiply;
+  background-size: auto, 320px;
+  border-radius: 20px;
+  padding: 24px 16px;
+ 
+} 
+
+
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: #FFFFFF; }
+  ::-webkit-scrollbar-thumb { background: #002440; border-radius: 99px; }
+  ::-webkit-scrollbar-thumb:hover { background: #001828; }
+
+  ::selection { background-color: #e8f0f7; color: #002440; }
+  :focus-visible { outline-color: #002440; }
+}
+
+@layer utilities {
+  /* Navy replaces gold everywhere */
+  .bg-dawraz-black    { background-color: #002440; }
+  .bg-dawraz-gold     { background-color: #002440; }
+  .bg-dawraz-pale     { background-color: #e8f0f7; }
+  .bg-dawraz-bronze   { background-color: #001828; }
+  .bg-dawraz-charcoal { background-color: #333333; }
+  .bg-dawraz-cream    { background-color: #FFFFFF; }
+  .bg-dawraz-navy     { background-color: #002440; }
+
+  .text-dawraz-black    { color: #002440; }
+  .text-dawraz-gold     { color: #002440; }
+  .text-dawraz-pale     { color: #e8f0f7; }
+  .text-dawraz-bronze   { color: #001828; }
+  .text-dawraz-charcoal { color: #333333; }
+  .text-dawraz-cream    { color: #FFFFFF; }
+  .text-dawraz-navy     { color: #002440; }
+
+  .border-dawraz-gold   { border-color: #002440; }
+  .border-dawraz-bronze { border-color: #001828; }
+  .border-dawraz-black  { border-color: #002440; }
+
+  /* Navy button */
+  .btn-gold {
+    background: linear-gradient(135deg, #002440 0%, #001828 100%);
+    color: #ffffff;
+    font-weight: 600;
+    transition: opacity 0.2s, transform 0.15s;
+  }
+  .btn-gold:hover { opacity: 0.88; transform: translateY(-1px); }
+
+  /* White outline button */
+  .btn-black {
+    background: #ffffff;
+    color: #002440;
+    border: 1px solid #002440;
+    font-weight: 600;
+    transition: background 0.2s, color 0.2s;
+  }
+  .btn-black:hover { background: #002440; color: #ffffff; }
+
+  /* Navy shimmer */
+  /* ── Product Description Text Fix ── */
+  .product-description {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+    display: block !important;
+    padding-right: 1px;
+  }
+  .product-description *,
+  .product-description p,
+  .product-description span,
+  .product-description strong,
+  .product-description em,
+  .product-description li,
+  .product-description h1,
+  .product-description h2,
+  .product-description h3,
+  .product-description h4,
+  .product-description div {
+    max-width: 100% !important;
+    width: auto !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    white-space: normal !important;
+    word-break: normal !important;
+    word-wrap: normal !important;
+    overflow-wrap: normal !important;
+    hyphens: none !important;
+  }
+  .product-description p {
+    margin-bottom: 8px;
+    line-height: 1.75;
+    font-size: 0.875rem;
+    color: #4b5563;
+    display: block;
+  }
+  .product-description h1,
+  .product-description h2,
+  .product-description h3,
+  .product-description h4 {
+    font-weight: 700;
+    color: #1f2937;
+    margin: 10px 0 6px;
+  }
+  .product-description ul,
+  .product-description ol {
+    padding-left: 18px;
+    margin-bottom: 6px;
+    font-size: 0.875rem;
+    color: #4b5563;
+  }
+  .product-description li { margin-bottom: 3px; }
+  .product-description strong { font-weight: 700; color: #111827; }
+  .product-description em { font-style: italic; }
+
+  .shimmer-gold {
+    background: linear-gradient(90deg, #FFFFFF 25%, #e8f0f7 50%, #FFFFFF 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+  }
+  @keyframes shimmer {
+    0%   { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+  }
+
+  /* Navy divider */
+  .divider-gold {
+    border: none;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #002440, transparent);
+  }
+}
+
+@keyframes expand {
+  from { width: 0; }
+  to   { width: 120px; }
+}
+.animate-expand {
+  animation: expand 0.8s ease-out 0.3s forwards;
+}
