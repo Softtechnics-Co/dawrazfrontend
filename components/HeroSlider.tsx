@@ -121,10 +121,6 @@ export default function HeroSlider() {
         </div>
       ))}
 
-      {/* Gradient overlay */}
-      <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/20 to-transparent" />
-      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-
       {/* ── Mobile: bottom-left text + button ── */}
       <div className="absolute inset-0 flex flex-col justify-end px-5 pb-12 max-w-xl gap-2 md:hidden">
         {s.heading3 && (
