@@ -1,6 +1,6 @@
 import { Category, Product, Order, Cart } from './types'
 
-const BASE_URL = (process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5006').replace(/\/$/, '')
+const BASE_URL = (process.env.NEXT_PUBLIC_API_URL || 'dawraz-store-backend.duckdns.org').replace(/\/$/, '')
 
 async function apiFetch<T>(
   path: string,
