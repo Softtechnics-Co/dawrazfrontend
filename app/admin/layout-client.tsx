@@ -23,7 +23,7 @@ export default function AdminLayoutClient({ children }: { children: React.ReactN
     const token = localStorage.getItem('token')
     if (!token) { router.replace('/admin/login'); return }
 
-    fetch('https://dawrazbackend.vercel.app/api/auth/me', {
+    fetch('http://localhost:5006/api/auth/me', {
       headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' }
     })
       .then(res => res.json())

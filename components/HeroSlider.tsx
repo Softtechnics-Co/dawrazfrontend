@@ -33,7 +33,7 @@ export default function HeroSlider() {
   }
 
   useEffect(() => {
-    const base = (process.env.NEXT_PUBLIC_API_URL || 'https://dawrazbackend.vercel.app').replace(/\/$/, '')
+    const base = (process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5006').replace(/\/$/, '')
     fetch(`${base}/api/slider`)
       .then(r => r.json())
       .then(d => { setSliders(d.sliders || []); setLoading(false) })

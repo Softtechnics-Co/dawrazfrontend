@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react'
 
-const BASE = (process.env.NEXT_PUBLIC_API_URL || 'https://dawrazbackend.vercel.app').replace(/\/$/, '')
+const BASE = (process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5006').replace(/\/$/, '')
 
 export default function AnnouncementBar() {
   const [text, setText]       = useState('')

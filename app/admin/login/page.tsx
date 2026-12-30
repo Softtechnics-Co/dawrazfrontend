@@ -5,7 +5,7 @@ import { useSearchParams, useRouter } from 'next/navigation'
 import Link from 'next/link'
 import { Lock, Mail, Loader2 } from 'lucide-react'
 
-const BASE_URL = process.env.BACKEND_URL || 'https://dawrazbackend.vercel.app'
+const BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5006'
 
 function LoginForm() {
   const router      = useRouter()

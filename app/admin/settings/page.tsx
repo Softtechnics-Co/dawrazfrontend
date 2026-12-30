@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { Loader2, Save, CheckCircle, Megaphone, Tag, ArrowRight } from 'lucide-react'
 
-const BASE = (process.env.NEXT_PUBLIC_API_URL || 'https://dawrazbackend.vercel.app').replace(/\/$/, '')
+const BASE = (process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5006').replace(/\/$/, '')
 
 function getToken() {
   if (typeof window === 'undefined') return ''

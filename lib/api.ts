@@ -1,6 +1,6 @@
 import { Category, Product, Order, Cart } from './types'
 
-const BASE_URL = (process.env.NEXT_PUBLIC_API_URL || 'https://dawrazbackend.vercel.app').replace(/\/$/, '')
+const BASE_URL = (process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5006').replace(/\/$/, '')
 
 async function apiFetch<T>(
   path: string,
